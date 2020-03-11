@@ -16,7 +16,42 @@ As shown in the PFD, the reactants are fed from their respective tanks (not show
 <img src="https://latex.codecogs.com/gif.latex?C_{3}H_{6}\;&space;&plus;\;&space;C_6H_6\;&space;\rightarrow&space;\;&space;C_9H_{12}\;&space;\;&space;\;&space;\;&space;\;&space;(1)" title="C_{3}H_{6}\; +\; C_6H_6\; \rightarrow \; C_9H_{12}\; \; \; \; \; (1)" /></a> <br>
 <img src="https://latex.codecogs.com/gif.latex?C_3H_6\;&space;&plus;\;&space;C_9H_{12}\;&space;\rightarrow&space;\;&space;C_{12}H_{18}\;&space;\;&space;\;&space;\;&space;\;&space;(2)" title="C_3H_6\; +\; C_9H_{12}\; \rightarrow \; C_{12}H_{18}\; \; \; \; \; (2)" /></a> <br>
 
-C_{3}H_6 is propylene, C6H6 is benzene, C9H12 is cumene, and C12H18 is p-diisopropyl benzene (p-DIPB). These reactions are exothermic and the heats of reaction are utilized to produce high-pressure steam from boiler feed water in the reactor. The stream leaving the reactor is sent to a flash drum where the fuel gas impurities are separated. This fuel gas will be used as fuel for a furnace in another on-site process. The bottom liquid stream from the flash drum is then sent to the first tray distillation column where benzene is separated as the distillate product and then recycled. The bottoms product is sent to the second tray distillation column where the cumene product is separated from p-DIPB. 
+C3H6 is propylene, C6H6 is benzene, C9H12 is cumene, and C12H18 is p-diisopropyl benzene (p-DIPB). These reactions are exothermic and the heats of reaction are utilized to produce high-pressure steam from boiler feed water in the reactor. The stream leaving the reactor is sent to a flash drum where the fuel gas impurities are separated. This fuel gas will be used as fuel for a furnace in another on-site process. The bottom liquid stream from the flash drum is then sent to the first tray distillation column where benzene is separated as the distillate product and then recycled. The bottoms product is sent to the second tray distillation column where the cumene product is separated from p-DIPB. <br>
+
+The details of the process and streams are summarized as a stream flow table that is shown below in table y. <br>
+
+**Table y.** Stream flow table that summarizes major stream conditions for the Cumene production process (Unit 800). <br>
+![Stream_Table](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Stream_Table.jpg) <br>
+
+This table summarizes the flow conditions for all the streams present in the PFD shown before. This information also provides the manufacturing capacity of this process and allows for yearly revenues and expenses to be calculated from product sales and raw material costs. Similarly, the utilities associated with this process are summarized in table y below. <br>
+
+**Table y.** Utility Stream Table for Unit 800.<br>
+![Utility_Table](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Utility_Table.jpg) <br>
+
+Additionally, the equipment summary is available below in table y. The equipment table lists all the equipment to be purchased and installed as well as the specifications for each piece of equipment. <br>
+
+**Table y.** Major equipment summary for Unit 800. <br>
+![Equip_Summary_1](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Equip_Summary_1.PNG) 
+![Equip_Summary_2](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Equip_Summary_2.PNG)
+![Equip_Summary_3](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Equip_Summary_3.PNG)
+<br>
+
+From the specifications provided by the equipment summary table, each piece of equipment was appropriately costed using the CAPCOST tool. The equipment costs are shown below in table y and itemized by piece of equipment.<br>
+
+**Table y.** Equipment Costs from CAPCOST (CEPCI = 620) <br>
+![Itemized_Equipment_Costs](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Itemized_Equipment_Costs.jpg) <br>
+
+Similarly, the utility costs were also estimated using the CAPCOST tool. The energy usage of each equipment was obtained from our Aspen simulation. The utility costs are summarized below in table y. <br>
+
+**Table y.** Utility Costs Summary <br>
+**Add utility image!!!!!!!** <br>
+
+Based on the production rate and reactant feed rate shown in the stream flow table, the income from product sales and expenses for raw materials can be calculated. Additionally, other manufacturing related costs, such as costs of operating labor, were calculated based on the equipment summary and utility summary. There are no waste streams in this process so there is no cost associated with waste treatment. <br>
+
+**Table y.** Raw Materials Costs and Product Sales <br>
+![RawMaterials_ProductSales](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/RawMaterials_Product_Sales.jpg) <br>
+
+Benzene and propylene prices taken from Turton Table 8.4 (August 2008). Propane price taken from eia.gov (March 2020). Cumene price taken from icis.com (April 2012). Fuel gas price taken from Turton Table 8.3 as “Natural Gas;” stream 9 conditions converted to standard temperature and pressure so pricing by volume could be calculated (date unknown). P-DIPB price taken as “Fuel Oil” from Turton Table 8.3 (date unknown).
 
 ## **Discussion**
 
