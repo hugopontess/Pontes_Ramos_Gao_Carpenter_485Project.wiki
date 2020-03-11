@@ -18,7 +18,7 @@
 
 **Other Sections**
 
-*Appendix**
+**Appendix**
 
 
 
