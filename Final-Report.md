@@ -1,10 +1,14 @@
-## **Letter of Transmittal**
+## **Letter of Transmittal** <br>
 
-## **Title Page**
+## **Title Page** <br>
 
-## **Abstract or Executive Summary**
+## **Abstract or Executive Summary** <br>
 
-## **Table of Contents**
+## **Table of Contents** <br>
+
+## **Introduction** <br>
+
+Given there is a high demand for phenol-derived plasticizers, we were asked to investigate the possibility of a new, grass-roots cumene plant, which would be necessary to make phenol. In order to complete this job, we were tasked with completing a preliminary design of a 100,000 metric ton/year cumene process and study the economics of this design. We were given a new catalyst that supposedly has higher conversion of cumene from benzene and propylene. Using ASPEN, we were able to obtain the necessary information to design the process, produce full stream tables including utility streams, design each piece of equipment, and obtain a full economic analysis. This economic analysis includes equipment cost, utilities cost, raw materials cost, and labor cost, showing the profitability of the process. The design assumes a construction period of two years, a project plant life of 10 years, a marginal taxation rate of 35%, and a 9% p.a. after-tax internal hurdle. <br>
 
 ## **Results** <br>
 The process flow diagram (PFD) for the suggested process is shown below in figure x. <br>
