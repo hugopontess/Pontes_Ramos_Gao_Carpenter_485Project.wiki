@@ -54,7 +54,7 @@ Similarly, the utility costs were also estimated using the CAPCOST tool. The ene
 Based on the production rate and reactant feed rate shown in the stream flow table, the income from product sales and expenses for raw materials can be calculated. Additionally, other manufacturing related costs, such as costs of operating labor, were calculated based on the equipment summary and utility summary. There are no waste streams in this process so there is no cost associated with waste treatment. <br>
 
 **Table y.** Raw Materials Costs and Product Sales <br>
-![RawMaterials_ProductSales](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/RawMaterials_Product_Sales.jpg) <br>
+![RawMaterialExpenses_ProductSales](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/RawMaterials_ProductSales_summary.jpg) <br>
 
 **Cite appropriately at end and add to references** Benzene and propylene prices taken from Turton Table 8.4 (August 2008). Propane price taken from eia.gov (March 2020). Cumene price taken from icis.com (April 2012). Fuel gas price taken from Turton Table 8.3 as “Natural Gas;” stream 9 conditions converted to standard temperature and pressure so pricing by volume could be calculated (date unknown). P-DIPB price taken as “Fuel Oil” from Turton Table 8.3 (date unknown). <br>
 
