@@ -49,7 +49,7 @@ From the specifications provided by the equipment summary table, each piece of e
 Similarly, the utility costs were also estimated using the CAPCOST tool. The energy usage of each equipment was obtained from our Aspen simulation. The utility costs are summarized below in table y. <br>
 
 **Table y.** Utility Costs Summary <br>
-**Add utility image!!!!!!!** <br>
+![Utility_Costs](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Utility_Costs.jpg) <br>
 
 Based on the production rate and reactant feed rate shown in the stream flow table, the income from product sales and expenses for raw materials can be calculated. Additionally, other manufacturing related costs, such as costs of operating labor, were calculated based on the equipment summary and utility summary. There are no waste streams in this process so there is no cost associated with waste treatment. <br>
 
