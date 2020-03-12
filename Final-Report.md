@@ -56,7 +56,7 @@ Based on the production rate and reactant feed rate shown in the stream flow tab
 **Table y.** Raw Materials Costs and Product Sales <br>
 ![RawMaterialExpenses_ProductSales](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/RawMaterials_ProductSales_summary.jpg) <br>
 
-**Cite appropriately at end and add to references** Benzene and propylene prices taken from Turton Table 8.4 (August 2008). Propane price taken from eia.gov (March 2020). Cumene price taken from icis.com (April 2012). Fuel gas price taken from Turton Table 8.3 as “Natural Gas;” stream 9 conditions converted to standard temperature and pressure so pricing by volume could be calculated (date unknown). P-DIPB price taken as “Fuel Oil” from Turton Table 8.3 (date unknown). <br>
+**Cite appropriately at end and add to references**  <br>
 
 The annual labor costs were estimated using the correlation derived by Alkhayat and Gerrard **Cite appropriately at end** (Alkhayat, W. A., and A. M. Gerrard, Estimating Manning Levels for Process Plants, AACE Transactions, I.2.1–I.2.4, 1984.). This estimation suggests that we need 2.93 operators per shift to run this plant. We can multiply this value by 4.5 by assuming that 4.5 operators are needed to cover every shift in an year. This results in 14 total operators needed to run this plant in a year. We can then assume that each operator will earn $59,580 per year **Cite** (Bureau of Labor Statistics, U.S. Department of Labor, http://www.bls.gov/data/.) and this results in an annual labor cost of $834,120 per year. <br>
 
