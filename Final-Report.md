@@ -61,6 +61,7 @@ Based on the production rate and reactant feed rate shown in the stream flow tab
 The annual labor costs were estimated using the correlation derived by Alkhayat and Gerrard **Cite appropriately at end** (Alkhayat, W. A., and A. M. Gerrard, Estimating Manning Levels for Process Plants, AACE Transactions, I.2.1–I.2.4, 1984.). This estimation suggests that we need 2.93 operators per shift to run this plant. We can multiply this value by 4.5 by assuming that 4.5 operators are needed to cover every shift in an year. This results in 14 total operators needed to run this plant in a year. We can then assume that each operator will earn $59,580 per year **Cite** (Bureau of Labor Statistics, U.S. Department of Labor, http://www.bls.gov/data/.) and this results in an annual labor cost of $834,120 per year. <br>
 
 ## **Discussion**
+In order to scale up the cumene production plant from 90,000 tons/year to 100,000 tons/year using the new catalyst, we had to appropriately optimize the reactor. Although the new catalyst provides improved 
 
 ## **Conclusions**
 
