@@ -117,3 +117,17 @@ Appendix B - Full Aspen Report <br>
 ![Aspen-Process](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Screenshots/Aspen_Process.JPG) <br>
 
 ![PFD-streamtable](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Screenshots/PFD_Streamtable_Excel.PNG) <br>
+
+![E-801_Summary](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/e-801_summary.PNG) <br>
+
+![E-802_Summary](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/e-802_summary.PNG) <br>
+
+![H-801_Summary](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/h-801_summary.PNG) <br>
+
+![P-801_summary](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/p-801_summary.PNG) <br>
+
+![p-802_summary](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/p-802_summary.PNG) <br>
+
+![t-801_summary](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/t-801_summary.PNG) <br>
+
+![t-802_summary](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/t-802_summary.PNG)
