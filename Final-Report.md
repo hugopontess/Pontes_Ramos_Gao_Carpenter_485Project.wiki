@@ -4,7 +4,7 @@
 
 ## **Abstract or Executive Summary** <br>
 
-## **Table of Contents** <br>
+## **Contents** <br>
 
 ## **Introduction** <br>
 
@@ -100,5 +100,6 @@ First, the hazards associated with the materials itself need to be accounted for
 Additionally, the temperature and pressure of some streams and equipment are at considerably large values, especially in and around the reactor, so appropriate safety measures and actions must be in place for those equipment and streams. Rigorous and robust control structures around those streams and equipment will be employed to ensure that adequate process conditions are met and tightly controlled. These control structures will be allowed to shut down parts of the processes or the entire process in the case of an emergency.
 
 ## **Environmental Concerns**
+There are not too many outstanding environmental concerns that must be employed that deviates from any basic environmental precautions that are normally taken at any plant. There are also no waste streams that are present in this process so there are no environmental concerns involving waste stream treatment. However, it must be noted that p-DIPB can be very toxic to aquatic life **CITE** (https://pubchem.ncbi.nlm.nih.gov/compound/p-diisopropylbenzene#section=GHS-Classification). Therefore, care must be taken to remove any potential p-DIPB leaks that may end up in the surrounding environment/aquatic life. In our process, we plan to sell p-DIPB as a product as well so there should be minimal concerns regarding p-DIPB treatment and its effect on aquatic life.
 
 ## **Appendix**
