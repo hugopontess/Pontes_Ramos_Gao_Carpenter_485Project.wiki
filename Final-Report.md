@@ -1,8 +1,18 @@
 ## **Letter of Transmittal** <br>
+There is a current need to produce cumene in an efficient and productive way due to high demand of phenol-derived plasticizers. As design engineers in this project, we developed a 100,000 metric ton/year grass-roots cumene plant, which is necessary to make phenol. Using computational tools to generate necessary data, we developed the design for a cumene plant using a new proprietary catalyst, which increased cumene conversion. In order to meet production goals, reactor size and temperature were optimized. The net present value of the plant after 10 years is $78,106,000, showing the profitability of the process. <br>
 
 ## **Title Page** <br>
 
-## **Abstract or Executive Summary** <br>
+Project 6. Design of a New, 100,000-Metric-Tons-per-Year Cumene Production Facility. <br>
+
+Nathanael Ramos, Tora Gao, James Carpenter, and Hugo Pontes <br>
+
+CHEM E 485 - Process Design I <br>
+
+March 18th, 2020 <br>
+
+## **Abstract** <br>
+Due to high demand of phenol-derived plasticizers, we developed a 100,000 metric ton/year grass-roots cumene plant needed to make phenol. Using ASPEN, we designed a cumene plant using a new proprietary catalyst, which increased cumene conversion. In order to meet production goals, reactor size and temperature were optimized. The temperature of the reactor was increased to 365 °C, along with the number of tubes to optimize area of reaction. Years 1-9 show a non-discounted cash flow of $25.7 million, and year 10 shows a cumulative discounted cash flow of $184.9 million. The net present value of the plant after 10 years is $78,106,000, showing the profitability of the process. <br>
 
 ## **Contents** <br>
 Introduction <br>
