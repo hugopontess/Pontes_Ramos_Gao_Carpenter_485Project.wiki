@@ -63,14 +63,22 @@ The annual labor costs were estimated using the correlation derived by Alkhayat 
 **Table y.** Cost Summary and Assumed Values <br>
 ![Cost%20Summary](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Cost%20Summary.PNG) <br>
 
+In Table # above is a summary of the assumed and calculated values used for the economic analysis for the cumene plant. The cost of land and salvage value were assumed values. The fixed capital investment (without land) was assumed to be the grassroots cost of the plant equipment calculated in CAPCOST as reported in Table # above. The working capital was estimated by the formula used in CAPCOST (equation #). The total capital investment was calculated from the sum of the fixed capital investment and working capital. The cost of operating labor was calculated as described above. The cost of utilities and raw materials were calculated as reported above in Tables # and #. The annual cost of manufacturing was calculated using equation #. Revenue was estimated from the selling of cumene product and fuel gases as reported in Table #. The after-tax internal hurdle rate was used in the calculation of the net present value of the plant which is $78,106,000. 
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=W&space;=&space;0.1(FCI_L&space;&plus;&space;C_{RM}&space;&plus;&space;C_{OL})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?W&space;=&space;0.1(FCI_L&space;&plus;&space;C_{RM}&space;&plus;&space;C_{OL})" title="W = 0.1(FCI_L + C_{RM} + C_{OL})" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=COM_d&space;=&space;0.18FCI_L&plus;2.73C_{OL}&plus;1.23(C_{UT}&plus;C_{RM})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?COM_d&space;=&space;0.18FCI_L&plus;2.73C_{OL}&plus;1.23(C_{UT}&plus;C_{RM})" title="COM_d = 0.18FCI_L+2.73C_{OL}+1.23(C_{UT}+C_{RM})" /></a>
+
 ![Discrete%20Non-Discounted%20Cashflow%20Diagram](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Discrete%20Non-Discounted%20Cashflow%20Diagram.PNG) <br>
-**Figure y.** Discrete Non-Discounted Cashflow Diagram <br>
+**Figure y.** Discrete Non-Discounted Cash-flow Diagram <br>
 
 ![Discrete%20Discounted%20Cashflow%20Diagram](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Discrete%20Discounted%20Cashflow%20Diagram.PNG) <br>
-**Figure y.** Discrete Discounted Cashflow Diagram <br>
+**Figure y.** Discrete Discounted Cash-flow Diagram <br>
 
 ![Cumulative%20Discounted%20Cashflow%20Diagram](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Cumulative%20Discounted%20Cashflow%20Diagram.PNG) <br>
-**Figure y.** Cumulative Discounted Cashflow Diagram <br>
+**Figure y.** Cumulative Discounted Cash-flow Diagram <br>
+
+The cash-flow diagrams for the process are presented in Figures #, #, and #. This process has significant potential as the fixed capital investment is paid for just in the first year's profit alone. The cost of raw materials and revenue is significantly greater than the fixed capital investment due to the high target production rates.
 
 ## **Discussion**
 In order to scale up the cumene production plant from 90,000 tons/year to 100,000 tons/year using the new catalyst, we had to appropriately optimize the reactor. Although the new catalyst provides improved conversion and product yield, we still needed to optimize various parameters of the reactor to be able to reach the production goal. To do so, we mainly optimized the reactor size (in terms of the number of tubes) and reactor temperature. We first increased the temperature from 350°C to 365°C to increase the single-pass conversion through the reactor. Temperature was something we were comfortable with increasing because going from 350°C to 365°C does not need a different material of construction (carbon steel will still be suitable) and will not significantly increase the utility costs associated with the fired heater: the increase in product yield will certainly outweigh the extra utility costs associated with a higher temperature. Next, we increased the number of tubes in the reactor to increase the reaction area/time to increase the conversion. Similarly to the temperature, we were comfortable with increasing the capital cost associated with the reactor because the increase in product sales outweigh this increase in initial capital cost. <br>
