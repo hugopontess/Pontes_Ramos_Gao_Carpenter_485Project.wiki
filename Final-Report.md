@@ -104,6 +104,6 @@ Additionally, the temperature and pressure of some streams and equipment are at 
 There are not too many outstanding environmental concerns that must be employed that deviates from any basic environmental precautions that are normally taken at any plant. There are also no waste streams that are present in this process so there are no environmental concerns involving waste stream treatment. However, it must be noted that p-DIPB can be very toxic to aquatic life **CITE** (https://pubchem.ncbi.nlm.nih.gov/compound/p-diisopropylbenzene#section=GHS-Classification). Therefore, care must be taken to remove any potential p-DIPB leaks that may end up in the surrounding environment/aquatic life. In our process, we plan to sell p-DIPB as a product as well so there should be minimal concerns regarding p-DIPB treatment and its effect on aquatic life.
 
 ## **Appendix**
-# **Appendix A - Calculations**
+### **Appendix A - Calculations**
 
 
