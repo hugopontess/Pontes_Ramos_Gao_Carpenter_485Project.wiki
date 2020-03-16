@@ -36,7 +36,7 @@ This table summarizes the flow conditions for all the streams present in the PFD
 Additionally, the equipment summary is available below in table y. The equipment table lists all the equipment to be purchased and installed as well as the specifications for each piece of equipment. <br>
 
 **Table y.** Major equipment summary for Unit 800. <br>
-![Equip_Summary_1](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Equip_Summary_1.PNG)
+![Equip_Summary_1](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/equip_summary_1.PNG)
 ![Equip_Summary_2](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Equip_Summary_2.PNG)
 ![Equip_Summary_3](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Equip_Summary_3.PNG)
 <br>
