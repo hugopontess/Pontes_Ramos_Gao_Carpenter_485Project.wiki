@@ -44,7 +44,7 @@ Additionally, the equipment summary is available below in table y. The equipment
 From the specifications provided by the equipment summary table, each piece of equipment was appropriately costed using the CAPCOST tool. The equipment costs are shown below in table y and itemized by piece of equipment.<br>
 
 **Table y.** Equipment Costs from CAPCOST (CEPCI = 620) <br>
-![Itemized_Equip_Costs](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Itemized_Equipment_Cost.jpg) <br>
+![Itemized_Equip_Costs](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Itemized_Equipment_Costs.PNG) <br>
 
 Similarly, the utility costs were also estimated using the CAPCOST tool. The energy usage of each equipment was obtained from our Aspen simulation. The utility costs are summarized below in table y. <br>
 
