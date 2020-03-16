@@ -54,11 +54,23 @@ Similarly, the utility costs were also estimated using the CAPCOST tool. The ene
 Based on the production rate and reactant feed rate shown in the stream flow table, the income from product sales and expenses for raw materials can be calculated. Additionally, other manufacturing related costs, such as costs of operating labor, were calculated based on the equipment summary and utility summary. There are no waste streams in this process so there is no cost associated with waste treatment. <br>
 
 **Table y.** Raw Materials Costs and Product Sales <br>
-![RawMaterialExpenses_ProductSales](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/RawMaterials_ProductSales_summary.jpg) <br>
+![Raw Materials](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Raw%20Materials.PNG) <br>
 
 **Cite appropriately at end and add to references**  <br>
 
 The annual labor costs were estimated using the correlation derived by Alkhayat and Gerrard **Cite appropriately at end** (Alkhayat, W. A., and A. M. Gerrard, Estimating Manning Levels for Process Plants, AACE Transactions, I.2.1–I.2.4, 1984.). This estimation suggests that we need 2.93 operators per shift to run this plant. We can multiply this value by 4.5 by assuming that 4.5 operators are needed to cover every shift in an year. This results in 14 total operators needed to run this plant in a year. We can then assume that each operator will earn $59,580 per year **Cite** (Bureau of Labor Statistics, U.S. Department of Labor, http://www.bls.gov/data/.) and this results in an annual labor cost of $834,120 per year. <br>
+
+**Table y.** Cost Summary and Assumed Values <br>
+![Cost%20Summary](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Cost%20Summary.PNG) <br>
+
+![Discrete%20Non-Discounted%20Cashflow%20Diagram](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Discrete%20Non-Discounted%20Cashflow%20Diagram.PNG) <br>
+**Figure y.** Discrete Non-Discounted Cashflow Diagram <br>
+
+![Discrete%20Discounted%20Cashflow%20Diagram](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Discrete%20Discounted%20Cashflow%20Diagram.PNG) <br>
+**Figure y.** Discrete Discounted Cashflow Diagram <br>
+
+![Cumulative%20Discounted%20Cashflow%20Diagram](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Cumulative%20Discounted%20Cashflow%20Diagram.PNG) <br>
+**Figure y.** Cumulative Discounted Cashflow Diagram <br>
 
 ## **Discussion**
 In order to scale up the cumene production plant from 90,000 tons/year to 100,000 tons/year using the new catalyst, we had to appropriately optimize the reactor. Although the new catalyst provides improved conversion and product yield, we still needed to optimize various parameters of the reactor to be able to reach the production goal. To do so, we mainly optimized the reactor size (in terms of the number of tubes) and reactor temperature. We first increased the temperature from 350°C to 365°C to increase the single-pass conversion through the reactor. Temperature was something we were comfortable with increasing because going from 350°C to 365°C does not need a different material of construction (carbon steel will still be suitable) and will not significantly increase the utility costs associated with the fired heater: the increase in product yield will certainly outweigh the extra utility costs associated with a higher temperature. Next, we increased the number of tubes in the reactor to increase the reaction area/time to increase the conversion. Similarly to the temperature, we were comfortable with increasing the capital cost associated with the reactor because the increase in product sales outweigh this increase in initial capital cost. <br>
