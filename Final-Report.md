@@ -112,3 +112,6 @@ Appendix B - Full Aspen Report <br>
 ### **Appendix A - Calculations**
 
 ### **Appendix B - Full Aspen Report**
+![Aspen-Process](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Screenshots/Aspen_Process.JPG) <br>
+
+![PFD-streamtable](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Screenshots/PFD_Streamtable_Excel.PNG) <br>
