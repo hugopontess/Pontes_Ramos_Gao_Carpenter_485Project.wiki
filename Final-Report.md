@@ -48,6 +48,8 @@ As shown in the PFD, the reactants are fed from their respective tanks (not show
 
 C3H6 is propylene, C6H6 is benzene, C9H12 is cumene, and C12H18 is p-diisopropyl benzene (p-DIPB). These reactions are exothermic and the heats of reaction are utilized to produce high-pressure steam from boiler feed water in the reactor. The stream leaving the reactor is sent to a flash drum where the fuel gas impurities are separated. This fuel gas will be used as fuel for a furnace in another on-site process. The bottom liquid stream from the flash drum is then sent to the first tray distillation column where benzene is separated as the distillate product and then recycled. The bottoms product is sent to the second tray distillation column where the cumene product is separated from p-DIPB. <br>
 
+Benzene, propylene, propane, cumene, and P-diisopropyl benzene are the components in this process, all hydrocarbons. We used the Soave-Redlich-Kwong (SRK) thermodynamic model in our ASPEN simulation. SRK is commonly used for systems containing hydrocarbons and light gases. All these compounds are non-polar because they contain only carbon and hydrogen meaning interactions between these compounds (particularly in the liquid phase) will most likely be ideal and not require liquid phase activity coefficients. This thermodynamic model yielded reasonable results that were comparable to the project description in Turton.
+
 The details of the process and streams are summarized as a stream flow table that is shown below in table 1. <br>
 
 **Table 1.** Stream flow table that summarizes major stream conditions for the Cumene production process (Unit 800). <br>
@@ -115,6 +117,8 @@ While the current design is expected to be profitable, it is not fully optimized
 
 ## **References**
 
+
+
 ## **Safety**
 There are many potential safety concerns that must be addressed to ensure that proper safety precautions are taken. We highlight some safety issues that must be taken into account. <br>
 
@@ -131,6 +135,8 @@ Appendix A - Calculations <br>
 Appendix B - Full Aspen Report <br>
 
 ### **Appendix A - Calculations**
+
+Individual equipment costs and associated utility costs were calculated in the attached "CAPCOST" Microsoft Excel spreadsheet provided by Turton. The cost of labor was estimated as described above in the results section. The raw materials, revenue costs, and cost of manufacturing were all calculated in the attached "Tables and Calculations for Final Report" Microsoft Excel spreadsheet. The data for cash flow diagrams and the associated plots were also performed in this spreadsheet using the economic analysis methods described by Turton in Table 9.4.
 
 ### **Appendix B - Full Aspen Report**
 ![Aspen-Process](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Screenshots/Aspen_Process.JPG) <br>
