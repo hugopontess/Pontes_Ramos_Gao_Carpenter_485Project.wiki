@@ -83,7 +83,7 @@ Based on the production rate and reactant feed rate shown in the stream flow tab
 **Table 6.** Raw Materials Costs and Product Sales <br>
 ![Raw Materials](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Raw%20Materials.PNG) <br>
 
-The annual labor costs were estimated using the correlation derived by Alkhayat and Gerrard [2]. This estimation suggests that we need 2.93 operators per shift to run this plant. We can multiply this value by 4.5 by assuming that 4.5 operators are needed to cover every shift in an year. This results in 14 total operators needed to run this plant in a year. We can then assume that each operator will earn $59,580 per year [3] and this results in an annual labor cost of $834,120 per year. <br>
+The annual labor costs were estimated using the correlation derived by Alkhayat and Gerrard [6]. This estimation suggests that we need 2.93 operators per shift to run this plant. We can multiply this value by 4.5 by assuming that 4.5 operators are needed to cover every shift in an year. This results in 14 total operators needed to run this plant in a year. We can then assume that each operator will earn $59,580 per year [7] and this results in an annual labor cost of $834,120 per year. <br>
 
 **Table 7.** Cost Summary and Assumed Values <br>
 ![Cost%20Summary](https://github.com/hugopontess/Pontes_Ramos_Gao_Carpenter_485Project/blob/master/Images%20for%20Final%20Report/Cost%20Summary.PNG) <br>
@@ -116,24 +116,28 @@ While the current design is expected to be profitable, it is not fully optimized
 ## **References**
 
 [1] Turton, Richard, et al. Analysis, Synthesis, and Design of Chemical Processes. 4th ed., Pearson Education International, 2012. <br>
-[2] Alkhayat, W. A., and A. M. Gerrard, Estimating Manning Levels for Process Plants, AACE Transactions, I.2.1–I.2.4, 1984. <br>
-[3] Bureau of Labor Statistics, U.S. Department of Labor, http://www.bls.gov/data/. (accessed Mar 16, 2020). <br>
-[4] PubChem. Cumene https://pubchem.ncbi.nlm.nih.gov/compound/7406 (accessed Mar 16, 2020). <br>
-[5] PubChem. Propane https://pubchem.ncbi.nlm.nih.gov/compound/6334 (accessed Mar 16, 2020). <br>
-[6] PubChem. Benzene https://pubchem.ncbi.nlm.nih.gov/compound/241 (accessed Mar 16, 2020). <br>
-[7] PubChem. Propylene https://pubchem.ncbi.nlm.nih.gov/compound/8252 (accessed Mar 16, 2020). <br>
-[8] PubChem. 1,4-Diisopropylbenzene https://pubchem.ncbi.nlm.nih.gov/compound/7486 (accessed Mar 16, 2020). <br>
+[2] Benzene Price Market Analysis - Echemi https://www.echemi.com/productsInformation/pid_Seven2868-benzene.html (accessed Mar 16, 2020).
+[3] Doyle, H. US cumene prices rise 8% https://www.icis.com/explore/resources/news/2008/03/14/9108772/us-cumene-prices-rise-8- (accessed Mar 16, 2020).
+[4] GmbH,  finanzen net. Natural Gas PRICE Today | Natural Gas Spot Price Chart | Live Price of Natural Gas per Ounce | Markets Insider https://markets.businessinsider.com/commodities/natural-gas-price (accessed Mar 16, 2020).
+[5] GmbH,  finanzen net. Heating Oil PRICE Today | Heating Oil Spot Price Chart | Live Price of Heating Oil per Ounce | Markets Insider https://markets.businessinsider.com/commodities/heating-oil-price (accessed Mar 16, 2020).
+[6] Alkhayat, W. A., and A. M. Gerrard, Estimating Manning Levels for Process Plants, AACE Transactions, I.2.1–I.2.4, 1984. <br>
+[7] Bureau of Labor Statistics, U.S. Department of Labor, http://www.bls.gov/data/. (accessed Mar 16, 2020). <br>
+[8] PubChem. Cumene https://pubchem.ncbi.nlm.nih.gov/compound/7406 (accessed Mar 16, 2020). <br>
+[9] PubChem. Propane https://pubchem.ncbi.nlm.nih.gov/compound/6334 (accessed Mar 16, 2020). <br>
+[10] PubChem. Benzene https://pubchem.ncbi.nlm.nih.gov/compound/241 (accessed Mar 16, 2020). <br>
+[11] PubChem. Propylene https://pubchem.ncbi.nlm.nih.gov/compound/8252 (accessed Mar 16, 2020). <br>
+[12] PubChem. 1,4-Diisopropylbenzene https://pubchem.ncbi.nlm.nih.gov/compound/7486 (accessed Mar 16, 2020). <br>
 
 
 ## **Safety**
 There are many potential safety concerns that must be addressed to ensure that proper safety precautions are taken. We highlight some safety issues that must be taken into account. <br>
 
-First, the hazards associated with the materials itself need to be accounted for. Cumene is a corrosive, irritant, and a health hazard where it may be moderately toxic by inhalation, ingestion, and skin absorption [4]. Therefore, it is important to make sure that there are no cumene leaks in the process and that cumene is handled with use of proper protective equipment to eliminate any contact/inhalation. Propane is flammable and easily ignited: additionally, it is heavier than air so if there is a leak, a flame can flash back to the leak source [5]. Therefore, it is important to ensure that there is no propane leak anywhere and if there is, there are no ignition sources that can ignite propane. Benzene is a flammable, irritant, and health hazard where exposure to it can cause neurological symptoms, immune system damage, increased risk of developing various cancers, and more [6]. Due to the many safety risks that benzene poses, it is critical that benzene leaks do not occur and proper protective equipment is used when handling benzene to eliminate exposure to the chemical. Propylene is similar to propane and is very flammable so it is important to minimize leaks and eliminate ignition sources [7]. Finally, p-DIPB is very toxic and can cause a variety of irritations and other more severe toxic effects [8]. Therefore, it is important that any potential exposure to p-DIPB is completely eliminated and protective equipment is always used within the plant to eliminate any potential exposure risks. <br>
+First, the hazards associated with the materials itself need to be accounted for. Cumene is a corrosive, irritant, and a health hazard where it may be moderately toxic by inhalation, ingestion, and skin absorption [8]. Therefore, it is important to make sure that there are no cumene leaks in the process and that cumene is handled with use of proper protective equipment to eliminate any contact/inhalation. Propane is flammable and easily ignited: additionally, it is heavier than air so if there is a leak, a flame can flash back to the leak source [9]. Therefore, it is important to ensure that there is no propane leak anywhere and if there is, there are no ignition sources that can ignite propane. Benzene is a flammable, irritant, and health hazard where exposure to it can cause neurological symptoms, immune system damage, increased risk of developing various cancers, and more [10]. Due to the many safety risks that benzene poses, it is critical that benzene leaks do not occur and proper protective equipment is used when handling benzene to eliminate exposure to the chemical. Propylene is similar to propane and is very flammable so it is important to minimize leaks and eliminate ignition sources [11]. Finally, p-DIPB is very toxic and can cause a variety of irritations and other more severe toxic effects [12]. Therefore, it is important that any potential exposure to p-DIPB is completely eliminated and protective equipment is always used within the plant to eliminate any potential exposure risks. <br>
 
 Additionally, the temperature and pressure of some streams and equipment are at considerably large values, especially in and around the reactor, so appropriate safety measures and actions must be in place for those equipment and streams. Rigorous and robust control structures around those streams and equipment will be employed to ensure that adequate process conditions are met and tightly controlled. These control structures will be allowed to shut down parts of the processes or the entire process in the case of an emergency.
 
 ## **Environmental Concerns**
-There are not too many outstanding environmental concerns that must be employed that deviates from any basic environmental precautions that are normally taken at any plant. There are also no waste streams that are present in this process so there are no environmental concerns involving waste stream treatment. However, it must be noted that p-DIPB can be very toxic to aquatic life [8]. Therefore, care must be taken to remove any potential p-DIPB leaks that may end up in the surrounding environment/aquatic life. In our process, we plan to sell p-DIPB as a product as well so there should be minimal concerns regarding p-DIPB treatment and its effect on aquatic life.
+There are not too many outstanding environmental concerns that must be employed that deviates from any basic environmental precautions that are normally taken at any plant. There are also no waste streams that are present in this process so there are no environmental concerns involving waste stream treatment. However, it must be noted that p-DIPB can be very toxic to aquatic life [12]. Therefore, care must be taken to remove any potential p-DIPB leaks that may end up in the surrounding environment/aquatic life. In our process, we plan to sell p-DIPB as a product as well so there should be minimal concerns regarding p-DIPB treatment and its effect on aquatic life.
 
 ## **Appendix**
 ### **Appendix - Contents** 
